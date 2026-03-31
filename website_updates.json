@@ -1,0 +1,233 @@
+{
+  "report_date": "2026-03-30",
+  "summary": {
+    "total_scanned": 480,
+    "with_websites": 91,
+    "without_websites": 389,
+    "priority_wineries": 168,
+    "sample_processed": 50,
+    "websites_found": 12,
+    "websites_validated": 4,
+    "not_found": 4
+  },
+  "websites_found": [
+    {
+      "name": "Private Vine Wines",
+      "filename": "PRIVATE-VINE-WINES.md",
+      "website": "https://privatevinewines.com/",
+      "status": "✅",
+      "location": "Santa Cruz, CA",
+      "address": "815 Almar Ave, Unit H, Santa Cruz, CA 95060",
+      "phone": "(831) 600-5773",
+      "notes": "Custom winemaking services, estate wines, sailing experiences"
+    },
+    {
+      "name": "Neely Wine",
+      "filename": "NEELY-WINE.md",
+      "website": "https://www.neelywine.com/",
+      "status": "✅",
+      "location": "Portola Valley, CA",
+      "address": "575 Portola Rd, Portola Valley, CA 94028",
+      "phone": "(650) 206-3213",
+      "notes": "Estate Pinot Noir & Chardonnay, Spring Ridge Vineyard, reservations required"
+    },
+    {
+      "name": "Mancini di Lucca Winery",
+      "filename": "MANCINI-DI-LUCCA-WINERY.md",
+      "website": "https://www.mdlwines.com",
+      "status": "✅",
+      "location": "Morgan Hill, CA",
+      "address": "1480 E Main Ave, Morgan Hill, CA 95037",
+      "email": "purchase@mdlwines.com",
+      "notes": "Family-owned boutique winery, tastings with winemaker Massimiliano in Napa"
+    },
+    {
+      "name": "Stockwell Cellars",
+      "filename": "STOCKWELL-CELLARS.md",
+      "website": "https://www.stockwellcellars.com/",
+      "status": "✅",
+      "location": "Santa Cruz, CA",
+      "address": "1100 Fair Ave, Unit A, Santa Cruz, CA 95060",
+      "phone": "(831) 818-9075",
+      "hours": "Thu 2-8pm, Fri 2-9pm, Sat 12-8pm, Sun 12-6pm",
+      "notes": "Urban winery, handcrafted wines, lower alcohol, wild yeast fermentation"
+    },
+    {
+      "name": "Castillos Hillside Shire Winery",
+      "filename": "CASTILLOS-HILLSIDE-SHIRE-WINERY.md",
+      "website": "https://www.castilloshillsideshirewinery.com/",
+      "alt_website": "https://castilloswinery.com/",
+      "status": "✅",
+      "location": "Morgan Hill, CA",
+      "address": "2215 Liberata Dr, Morgan Hill, CA 95037",
+      "phone": "(408) 776-8200",
+      "hours": "Sat 12-7pm, Sun 12-5pm",
+      "notes": "Established 2009, family estate, Cabernet & Petite Syrah in French Oak"
+    },
+    {
+      "name": "Lacuna Wines",
+      "filename": "LACUNA.md",
+      "website": "https://www.lacunawines.com/",
+      "status": "✅",
+      "location": "San Francisco, CA",
+      "phone": "(415) 264-4900",
+      "notes": "Collaborative venture, Rhone-style red blend, Syrah focus, Morgan Twain Peterson winemaker"
+    },
+    {
+      "name": "J Winston Winery",
+      "filename": "J-WINSTON-WINERY.md",
+      "website": "https://jwinstonwinery.com/",
+      "status": "✅",
+      "location": "Morgan Hill, CA",
+      "address": "536 Live Oak Ave, Morgan Hill, CA 95037",
+      "phone": "(669) 888-3222",
+      "hours": "Fri 2-7pm, Sat-Sun 12-6pm",
+      "notes": "Established 2017, Big Bold Flavorful wines, live music weekends, $15 tasting"
+    },
+    {
+      "name": "Alara Cellars",
+      "filename": "ALARA-CELLARS.md",
+      "website": "https://alaracellars.com/",
+      "status": "✅",
+      "location": "Morgan Hill, CA",
+      "address": "90 E 3rd St, Suite 70, Morgan Hill, CA 95037",
+      "phone": "(408) 834-8828",
+      "hours": "Sun-Thu 12-6pm, Fri-Sat 12-7pm",
+      "notes": "Established 2017, wine & fashion concept, Janu Arasu owner/winemaker, Top 10 Hot Brands 2018"
+    },
+    {
+      "name": "Mountain View Winery",
+      "filename": "MOUNTAIN-VIEW-WINERY.md",
+      "website": "https://www.mountainviewwines.com/",
+      "status": "✅",
+      "location": "Morgan Hill, CA",
+      "address": "1480 E Main Ave, Morgan Hill, CA",
+      "notes": "Established 1978, vineyards throughout California regions"
+    },
+    {
+      "name": "Anatum Winery",
+      "filename": "ANATUM-WINERY.md",
+      "website": "https://www.anatumwines.com/",
+      "status": "✅",
+      "location": "Watsonville, CA",
+      "address": "Falcon View Terrace, Watsonville, CA 95076",
+      "phone": "(831) 430-6123",
+      "email": "anatumwines@gmail.com",
+      "hours": "Sat-Sun 2-5pm",
+      "notes": "Opened 2018, Chris Broaddus winemaker, Chardonnay/Pinot Noir/Cabernet, custom crush"
+    },
+    {
+      "name": "Lightpost Winery",
+      "filename": "LIGHTPOST-WINERY.md",
+      "website": "https://www.lightpostwinery.com/",
+      "status": "✅",
+      "location": "Morgan Hill, CA",
+      "address": "900 Lightpost Way, Morgan Hill, CA 95037",
+      "phone": "(408) 762-7225",
+      "hours": "Thu-Sun 11:30am-5:30pm",
+      "notes": "Women-owned, French winemaker Christian Roguenant, Central Coast wines, kid & pet friendly"
+    },
+    {
+      "name": "Three Monkeys Wine",
+      "filename": "THREE-MONKEYS-WINE.md",
+      "website": "https://threemonkeyswine.com/",
+      "status": "✅",
+      "location": "San Francisco, CA",
+      "address": "218 Presidio Ave, San Francisco, CA 94115",
+      "phone": "(415) 845-3230",
+      "notes": "Established 2003, Sonoma Pinot Noir & Chardonnay, 10% revenue to children's charities, tasting room temporarily closed"
+    }
+  ],
+  "websites_validated": [
+    {
+      "name": "Ridge Vineyards",
+      "filename": "RIDGE-VINEYARDS.md",
+      "website_listed": "http://www.ridgewine.com",
+      "website_actual": "https://www.ridgewine.com/",
+      "status": "Active",
+      "redirect": "HTTP to HTTPS",
+      "notes": "Fully functional, 3 tasting room locations"
+    },
+    {
+      "name": "Bargetto",
+      "filename": "BARGETTO.md",
+      "website_listed": "http://www.bargetto.com",
+      "website_actual": "https://bargetto.com/",
+      "status": "Active",
+      "redirect": "HTTP to HTTPS",
+      "notes": "Fully functional, 2 tasting rooms (Santa Cruz & Monterey)"
+    },
+    {
+      "name": "David Bruce Winery",
+      "filename": "DAVID-BRUCE-WINERY.md",
+      "website_listed": "http://www.davidbrucewinery.com",
+      "website_actual": "https://davidbrucewinery.com/",
+      "status": "Active",
+      "redirect": "HTTP to HTTPS",
+      "notes": "Fully operational with e-commerce"
+    },
+    {
+      "name": "Page Mill Winery",
+      "filename": "PAGE-MILL-WINERY.md",
+      "website_listed": "http://www.pagemillwinery.com/",
+      "website_actual": "https://www.pagemillwinery.com/",
+      "status": "Active",
+      "redirect": "HTTP to HTTPS",
+      "notes": "Wix platform, fully functional"
+    }
+  ],
+  "not_found": [
+    {
+      "name": "Discovino",
+      "filename": "DISCOVINO.md",
+      "status": "✅",
+      "address": "6500 Brem Ln, Gilroy, CA 95020",
+      "abc_license": "626653 (Active)",
+      "notes": "No online presence found; may be very new, private operation, or recently closed despite active license"
+    },
+    {
+      "name": "Centamo",
+      "filename": "CENTAMO.md",
+      "status": "✅",
+      "location": "San Juan Bautista, CA",
+      "notes": "No results found; name may be spelled differently or location may be incorrect"
+    },
+    {
+      "name": "One Acre Estates Winery",
+      "filename": "ONE-ACRE-ESTATES-WINERY.md",
+      "status": "✅",
+      "address": "9548 Estates Dr, Gilroy, CA 95020",
+      "notes": "No online presence; possible small private operation"
+    },
+    {
+      "name": "Partage Wine",
+      "filename": "PARTAGE-WINE.md",
+      "status": "✅",
+      "address": "346 N Santa Cruz Ave, Los Gatos, CA 95030",
+      "notes": "No results; name may differ or recently opened"
+    }
+  ],
+  "unclear_status": [
+    {
+      "name": "Wolff and Father Wines",
+      "filename": "WOLFF-AND-FATHER-WINES.md",
+      "status": "✅",
+      "address": "514 Calabasas Rd, Watsonville, CA",
+      "notes": "Limited online presence; confused with Wolff Vineyards (San Luis Obispo). Makes cider and wine but no clear website. May be primarily wholesale/private."
+    }
+  ],
+  "update_instructions": {
+    "markdown_updates": [
+      "Update Web Site field in markdown files for all 'websites_found' entries",
+      "Consider updating HTTP URLs to HTTPS for validated websites",
+      "Add phone numbers and hours where available",
+      "Flag 'not_found' wineries for manual verification"
+    ],
+    "data_quality": [
+      "81% of wineries lack website information",
+      "Many small operations may intentionally have minimal web presence",
+      "ABC license is reliable indicator of active status",
+      "Some wineries operate appointment-only with minimal marketing"
+    ]
+  }
+}

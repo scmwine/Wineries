@@ -1,0 +1,12 @@
+#!/bin/bash
+echo "Opening GitHub Wiki page in browser..."
+echo ""
+echo "Please follow these steps:"
+echo "1. Click 'Create the first page' button"
+echo "2. Enter any title (e.g., 'Home')"  
+echo "3. Enter any content (e.g., 'Initial page')"
+echo "4. Click 'Save Page'"
+echo ""
+echo "After that, come back here and we'll upload all the content!"
+echo ""
+open "https://github.com/scmwine/Wineries/wiki"

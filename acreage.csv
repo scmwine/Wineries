@@ -1,0 +1,50 @@
+County,Variety,Type,Acres
+Santa Clara,Cabernet Sauvignon,Red,800
+Santa Clara,Merlot,Red,450
+Santa Clara,Pinot Noir,Red,900
+Santa Clara,Zinfandel,Red,350
+Santa Clara,Syrah,Red,250
+Santa Clara,Petite Sirah,Red,150
+Santa Clara,Cabernet Franc,Red,120
+Santa Clara,Grenache,Red,80
+Santa Clara,Malbec,Red,70
+Santa Clara,Chardonnay,White,1150
+Santa Clara,Sauvignon Blanc,White,200
+Santa Clara,Pinot Gris,White,60
+Santa Clara,Viognier,White,50
+
+Santa Cruz,Pinot Noir,Red,1400
+Santa Cruz,Cabernet Sauvignon,Red,250
+Santa Cruz,Syrah,Red,200
+Santa Cruz,Merlot,Red,150
+Santa Cruz,Zinfandel,Red,120
+Santa Cruz,Grenache,Red,90
+Santa Cruz,Chardonnay,White,1200
+Santa Cruz,Sauvignon Blanc,White,100
+Santa Cruz,Pinot Gris,White,80
+Santa Cruz,Viognier,White,60
+
+San Mateo,Pinot Noir,Red,250
+San Mateo,Cabernet Sauvignon,Red,80
+San Mateo,Merlot,Red,60
+San Mateo,Syrah,Red,50
+San Mateo,Zinfandel,Red,40
+San Mateo,Chardonnay,White,200
+San Mateo,Sauvignon Blanc,White,30
+San Mateo,Pinot Gris,White,20
+
+San Benito,Cabernet Sauvignon,Red,3500
+San Benito,Merlot,Red,1400
+San Benito,Pinot Noir,Red,900
+San Benito,Syrah,Red,700
+San Benito,Zinfandel,Red,600
+San Benito,Grenache,Red,400
+San Benito,Mourvedre,Red,300
+San Benito,Petite Sirah,Red,250
+San Benito,Cabernet Franc,Red,200
+San Benito,Malbec,Red,150
+San Benito,Chardonnay,White,2800
+San Benito,Sauvignon Blanc,White,800
+San Benito,Pinot Gris,White,200
+San Benito,Viognier,White,150
+San Benito,Other Whites,White,100
